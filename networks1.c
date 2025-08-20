@@ -1,5 +1,5 @@
 #include<stdio.h> 
-
+// ANSHU FORKING PRACTCAL
 void main()
 {
     int a[5][5] = {0, 7, 3, 999, 999, 7, 0, 1, 2, 6, 3, 1, 0, 2, 999, 999, 2, 2, 0, 4, 999, 6, 999, 4, 0};
